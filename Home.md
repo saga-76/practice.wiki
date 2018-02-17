@@ -1,4 +1,2 @@
-**Welcome to the practice wiki!**  
-``sdfdafasf``  
-1.   
-***
+# Welcome to the practice wiki!
+
